@@ -3,3 +3,6 @@ dist/
 .DS_Store
 
 # Logs
+
+*storybook.log
+storybook-static
